@@ -1,0 +1,19 @@
+Problem Statement :-
+
+Balance After N Transactions in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+current_balance = 1000
+
+for transaction in range(0 , int(input().strip())):
+    
+    data_list = input().strip().split()
+    
+    credit_or_debit = data_list[0]
+    
+    amount = int(data_list[1])
+    
+    current_balance = (current_balance + amount) if(credit_or_debit == '+') else (current_balance - amount)
+
+print(current_balance)
