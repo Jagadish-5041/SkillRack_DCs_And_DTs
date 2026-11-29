@@ -1,0 +1,7 @@
+Problem Statement :-
+
+X Character in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+(lambda S , X : [(print(character)) if(((index + 1) % X) == 0) else (print(character , end = "")) for index , character in enumerate(S)]) (input().strip() , int(input().strip()))
