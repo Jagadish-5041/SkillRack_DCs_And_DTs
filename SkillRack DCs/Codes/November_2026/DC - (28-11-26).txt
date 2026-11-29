@@ -1,0 +1,7 @@
+Problem Statement :-
+
+First Character Of Each Word in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+print(*[word_string[0] for word_string in input().strip().split()] , sep = "")
