@@ -1,0 +1,11 @@
+Problem Statement :-
+
+Characters Between Hash in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+S = input().strip()
+
+hash_indices_list = [index for index in range(0 , len(S)) if(S[index] == '#')]
+
+[print(*[S[string_index] for string_index in range((hash_indices_list[hash_indices_list_index] + 1) , ((hash_indices_list[(hash_indices_list_index + 1)] - 1) + 1))] , sep = "" , end = "") for hash_indices_list_index in range(0 , (len(hash_indices_list) - 1))]
