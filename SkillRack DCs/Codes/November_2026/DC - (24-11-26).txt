@@ -1,0 +1,21 @@
+Problem Statement :-
+
+Negative, Zero And Positive in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+N = int(input().strip())
+
+values_list = list(map(int , input().strip().split()))
+
+negative_numbers_list = []
+
+zeroes_list = []
+
+positive_numbers_list = []
+
+[(negative_numbers_list.append(value)) if(value < 0) else ((zeroes_list.append(value)) if(value == 0) else (positive_numbers_list.append(value))) for value in values_list]
+
+answer_list = (negative_numbers_list[::-1] + zeroes_list + positive_numbers_list[::-1])
+
+print(*answer_list)
