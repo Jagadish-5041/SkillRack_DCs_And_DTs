@@ -1,0 +1,39 @@
+Problem Statement :-
+
+Remove Prime Digits - Sum in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def is_prime_digit(digit):
+    
+    return ((digit == 2) or (digit == 3) or (digit == 5) or (digit == 7))
+
+def remove_prime_digits_from_N(N):
+    
+    new_N = 0
+    
+    powers_of_10 = 1
+    
+    while(N > 0):
+        
+        digit = (N % 10)
+        
+        if(not is_prime_digit(digit)):
+            
+            new_N = ((digit * powers_of_10) + new_N)
+            
+            powers_of_10 = (powers_of_10 * 10)
+        
+        N = (N // 10)
+    
+    return new_N
+
+X , Y = map(int , input().strip().split())
+
+new_X = remove_prime_digits_from_N(X)
+
+new_Y = remove_prime_digits_from_N(Y)
+
+modified_values_sum = (new_X + new_Y)
+
+print(modified_values_sum)
