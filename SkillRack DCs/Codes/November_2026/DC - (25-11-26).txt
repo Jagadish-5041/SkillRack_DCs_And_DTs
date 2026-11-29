@@ -1,0 +1,35 @@
+Problem Statement :-
+
+Common Factors Of X And Y in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def get_GCD(maximum_value , minimum_value):
+    
+    return ((maximum_value) if(minimum_value == 0) else (get_GCD(minimum_value , (maximum_value % minimum_value))))
+
+def get_factors(N):
+    
+    small_factors_list = []
+    
+    large_factors_list = []
+    
+    for number in range(1 , (int((N ** 0.5)) + 1)):
+        
+        if((N % number) == 0):
+            
+            small_factors_list.append(number)
+            
+            if(number != (N // number)):
+                
+                large_factors_list.append((N // number))
+    
+    factors_list = (small_factors_list + large_factors_list[::-1])
+    
+    return factors_list
+
+def get_common_factors(number_1 , number_2):
+    
+    return get_factors(get_GCD(max(number_1 , number_2) , min(number_1 , number_2)))
+
+print(*get_common_factors(*map(int , input().strip().split())))
