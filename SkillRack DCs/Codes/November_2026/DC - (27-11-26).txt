@@ -1,0 +1,7 @@
+Problem Statement :-
+
+Add Or Subtract X in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+(lambda N , values_list , X : print(*[(K - X) if(K >= X) else (K + X) for K in values_list])) (int(input().strip()) , list(map(int , input().strip().split())) , int(input().strip()))
