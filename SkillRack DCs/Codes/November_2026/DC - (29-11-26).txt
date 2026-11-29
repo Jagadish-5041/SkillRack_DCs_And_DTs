@@ -1,0 +1,13 @@
+Problem Statement :-
+
+String Values - Except The Length X in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+N , X = map(int , input().strip().split())
+
+string_values_list = [input().strip() for i in range(0 , N)]
+
+answer_list = [string for string in string_values_list if(len(string) != X)]
+
+(print(*answer_list , sep = "\n")) if(answer_list) else (print(-1))
