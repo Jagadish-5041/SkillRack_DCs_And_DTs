@@ -1,0 +1,49 @@
+Problem Statement :-
+
+Even Integers - Matrix in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def is_odd(N):
+    
+    return ((N & 1) == 1)
+
+def is_even(number):
+    
+    return ((number & 1) == 0)
+
+def get_smallest_factor_greater_than_1(N):
+    
+    for number in range(2 , (int((N ** 0.5)) + 1)):
+        
+        if((N % number) == 0):
+            
+            return number
+    
+    return N
+
+even_numbers_list = [number for i in range(0 , int(input().strip())) for number in list(map(int , input().strip().split())) if(is_even(number))]
+
+N = len(even_numbers_list)
+
+if(N == 0):
+    print(-1)
+    quit()
+
+R = (1) if(N == 1) else (get_smallest_factor_greater_than_1(N))
+
+C = (N // R)
+
+matrix = [[None for j in range(0 , C)] for i in range(0 , R)]
+
+even_numbers_list_index = 0
+
+for i in range(0 , R):
+    
+    for j in range(0 , C):
+        
+        matrix[i][j] = even_numbers_list[even_numbers_list_index]
+        
+        even_numbers_list_index = (even_numbers_list_index + 1)
+
+[print(*row_list) for row_list in matrix]
