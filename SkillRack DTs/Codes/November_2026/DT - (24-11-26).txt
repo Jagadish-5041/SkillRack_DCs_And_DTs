@@ -1,0 +1,7 @@
+Problem Statement :-
+
+Product - Each Digit in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+print(*[(int(digit_string_1) * int(digit_string_2)) for digit_string_1 , digit_string_2 in zip(*input().strip().split())])
