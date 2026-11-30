@@ -1,0 +1,7 @@
+Problem Statement :-
+
+Count Of Sum - First And Last in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+(lambda N , values_list : print(sum(1 for value in values_list if(value == (values_list[0] + values_list[-1]))))) (int(input().strip()) , list(map(int , input().strip().split())))
