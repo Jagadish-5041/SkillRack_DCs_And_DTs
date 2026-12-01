@@ -1,0 +1,15 @@
+Problem Statement :-
+
+Every Alternate N Character in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+data_list = input().strip().split()
+
+S = data_list[0]
+
+N = len(S)
+
+X = int(data_list[1])
+
+print(*[S[index : min((index + X) , N)] for index in range(0 , (N + X + 1) , (X * 2))] , sep = "")
