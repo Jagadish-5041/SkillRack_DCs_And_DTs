@@ -1,0 +1,33 @@
+Problem Statement :-
+
+Tenth Odd Even Digits Sum Max in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def get_tenth_digit(N):
+    
+    return ((N % 100) // 10)
+
+def is_odd(N):
+    
+    return ((N & 1) == 1)
+
+def is_even(N):
+    
+    return ((N & 1) == 0)
+
+odd_tenth_digits_sum = 0
+
+even_tenth_digits_sum = 0
+
+for number in list(map(int , input().strip().split())):
+    
+    tenth_digit = get_tenth_digit(number)
+    
+    odd_tenth_digits_sum = (odd_tenth_digits_sum + tenth_digit) if(is_odd(tenth_digit)) else (odd_tenth_digits_sum)
+    
+    even_tenth_digits_sum = (even_tenth_digits_sum + tenth_digit) if(is_even(tenth_digit)) else (even_tenth_digits_sum)
+
+maximum_sum_value = max(odd_tenth_digits_sum , even_tenth_digits_sum)
+
+print(maximum_sum_value)
