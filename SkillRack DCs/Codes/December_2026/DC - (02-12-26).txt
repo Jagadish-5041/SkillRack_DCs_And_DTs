@@ -1,0 +1,25 @@
+Problem Statement :-
+
+Convert Based On Base Value in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def convert_N_from_base_X_to_base_Y(N , from_base_X , to_base_Y):
+    
+    N_converted_from_base_X_to_base_Y = 0
+    
+    powers_of_base_X = 1
+    
+    while(N > 0):
+        
+        remainder = (N % to_base_Y)
+        
+        N_converted_from_base_X_to_base_Y = ((remainder * powers_of_base_X) + N_converted_from_base_X_to_base_Y)
+        
+        powers_of_base_X = (powers_of_base_X * from_base_X)
+        
+        N = (N // to_base_Y)
+    
+    return N_converted_from_base_X_to_base_Y
+
+(lambda N , base_X , base_Y : print(convert_N_from_base_X_to_base_Y(convert_N_from_base_X_to_base_Y(N , base_X , 10) , 10 , base_Y))) (int(input().strip()) , int(input().strip()) , int(input().strip()))
