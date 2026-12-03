@@ -1,0 +1,15 @@
+Problem Statement :-
+
+Count Of Each Vowel in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def is_vowel(character):
+    
+    return ((character.isalpha()) and (character in "aeiouAEIOU"))
+
+vowels_map = {vowel_alphabet : 0 for vowel_alphabet in "aeiou"}
+
+[vowels_map.__setitem__(alphabet , (vowels_map.get(alphabet) + 1)) for alphabet in input().strip() if(is_vowel(alphabet))]
+
+[print(key , value) for key , value in vowels_map.items()]
