@@ -1,0 +1,37 @@
+Problem Statement :-
+
+Replace Odd By Even Digits in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def is_odd(N):
+    
+    return ((N & 1) == 1)
+
+digit_strings_list = list(input().strip())
+
+odd_digits_list = []
+
+even_digits_list = []
+
+[(odd_digits_list.append(digit_string)) if(is_odd(int(digit_string))) else (even_digits_list.append(digit_string)) for digit_string in digit_strings_list]
+
+odd_digits_list_index = 0
+
+even_digits_list_index = 0
+
+for index , digit_string in enumerate(digit_strings_list):
+    
+    if(is_odd(int(digit_string))):
+        
+        digit_strings_list[index] = even_digits_list[even_digits_list_index]
+        
+        even_digits_list_index = (even_digits_list_index + 1)
+    
+    else:
+        
+        digit_strings_list[index] = odd_digits_list[odd_digits_list_index]
+        
+        odd_digits_list_index = (odd_digits_list_index + 1)
+
+print(*digit_strings_list , sep = "")
