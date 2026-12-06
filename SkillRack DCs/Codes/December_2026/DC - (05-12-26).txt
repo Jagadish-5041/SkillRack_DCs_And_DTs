@@ -1,0 +1,7 @@
+Problem Statement :-
+
+First And Last X Integers in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+(lambda N , values_list , X : print(("no") if(any((values_list[index] != values_list[(N - X + index)]) for index in range(0 , X))) else ("yes"))) (int(input().strip()) , list(map(int , input().strip().split())) , int(input().strip()))
