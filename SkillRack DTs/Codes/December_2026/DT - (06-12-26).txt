@@ -1,0 +1,21 @@
+Problem Statement :-
+
+Max Digit Sum - Max Value in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def get_digits_sum(N):
+    
+    digits_sum = 0
+    
+    while(N > 0):
+        
+        digit = (N % 10)
+        
+        digits_sum = (digits_sum + digit)
+        
+        N = (N // 10)
+    
+    return digits_sum
+
+(lambda N : print(sorted([(number , get_digits_sum(number)) for number in list(map(int , input().strip().split()))] , key = lambda data_tuple : ((data_tuple[1] * -1) , (data_tuple[0] * -1)))[0][0])) (int(input().strip()))
