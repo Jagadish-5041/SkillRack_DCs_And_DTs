@@ -1,0 +1,33 @@
+Problem Statement :-
+
+Largest Positive Or Largest Negative in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+import sys
+
+N = int(input().strip())
+
+count_of_positive_numbers = 0
+
+count_of_negative_numbers = 0
+
+largest_positive_number = (sys.maxsize * -1)
+
+largest_negative_number = (sys.maxsize * -1)
+
+for value in list(map(int , input().strip().split())):
+    
+    if(value > 0):
+        
+        count_of_positive_numbers = (count_of_positive_numbers + 1)
+        
+        largest_positive_number = max(largest_positive_number , value)
+    
+    elif(value < 0):
+        
+        count_of_negative_numbers = (count_of_negative_numbers + 1)
+        
+        largest_negative_number = max(largest_negative_number , value)
+
+print((-1) if((count_of_positive_numbers == 0) and (count_of_negative_numbers == 0)) else ((largest_positive_number) if(count_of_positive_numbers >= count_of_negative_numbers) else ((largest_negative_number) if(count_of_negative_numbers > count_of_positive_numbers) else (-999))))
