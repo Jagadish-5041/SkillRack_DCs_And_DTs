@@ -1,0 +1,7 @@
+Problem Statement :-
+
+Second Distinct Integer in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+(lambda N , values_list : print(list(dict.fromkeys(values_list))[1])) (int(input().strip()) , list(map(int , input().strip().split())))
