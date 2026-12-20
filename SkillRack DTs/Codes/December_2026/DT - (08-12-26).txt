@@ -1,0 +1,11 @@
+Problem Statement :-
+
+Odd Integers - Odd Positions in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def is_odd(N):
+    
+    return ((N & 1) == 1)
+
+(lambda N , values_list : print(*[value for index , value in enumerate(values_list) if((is_odd((index + 1))) and (is_odd(value)))])) (int(input().strip()) , list(map(int , input().strip().split())))
