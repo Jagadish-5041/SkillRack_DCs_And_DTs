@@ -1,0 +1,11 @@
+Problem Statement :-
+
+Count Consonants in Range in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def is_consonant(character):
+    
+    return ((character.isalpha()) and (character not in "aeiouAEIOU"))
+
+(lambda starting_alphabet , ending_alphabet : print(sum(1 for ASCII_value in range(ord(starting_alphabet) , (ord(ending_alphabet) + 1)) if(is_consonant(chr(ASCII_value)))))) (*input().strip().split())
