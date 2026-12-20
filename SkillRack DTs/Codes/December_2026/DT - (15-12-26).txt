@@ -1,0 +1,44 @@
+Problem Statement :-
+
+Largest First - Array Rotation in DT (Daily Test) in SkillRack in C - Programming
+
+Code :-
+
+#include <limits.h>
+
+void modify_array(int starting_index , int ending_index , int source_array[] , int destination_array[] , int *destination_array_index){
+    
+    for(int i = starting_index ; (i < ending_index) ; i++){
+        
+        destination_array[((*destination_array_index)++)] = source_array[i];
+    }
+}
+
+void rotateArr(int array[] , int N){
+    
+    int maximum_value = INT_MIN;
+    
+    int maximum_value_index = -999;
+    
+    for(int index = 0 ; (index < N) ; index++){
+        
+        if(maximum_value < array[index]){
+            
+            maximum_value = array[index];
+            
+            maximum_value_index = index;
+        }
+    }
+    
+    int answer_array[N];
+    
+    int answer_array_index = 0;
+    
+    modify_array(maximum_value_index , N , array , answer_array , &answer_array_index);
+    
+    modify_array(0 , maximum_value_index , array , answer_array , &answer_array_index);
+    
+    int array_index = 0;
+    
+    modify_array(0 , N , answer_array , array , &array_index);
+}
