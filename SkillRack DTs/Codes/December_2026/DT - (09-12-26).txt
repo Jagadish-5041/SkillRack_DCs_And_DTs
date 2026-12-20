@@ -1,0 +1,11 @@
+Problem Statement :-
+
+Subset Largest Value in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+N , T = map(int , input().strip().split())
+
+values_list = list(map(int , input().strip().split()))
+
+print(*[max(values_list[index : (index + T)]) for index in range(0 , (N - T + 1) , T)])
