@@ -1,0 +1,7 @@
+Problem Statement :-
+
+First Occurring Alphabet - Maximum Integer in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+(lambda N : print(*sorted([(data_string[0] , int(data_string[1 : ])) for data_string in input().strip().split()] , key = lambda data_tuple : (data_tuple[0] , (data_tuple[1] * - 1)))[0] , sep = "")) (int(input().strip()))
