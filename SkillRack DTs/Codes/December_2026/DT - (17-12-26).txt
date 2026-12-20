@@ -1,0 +1,27 @@
+Problem Statement :-
+
+Factors Of Factors Of N in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def get_factors_of_N(N):
+    
+    small_factors_list = []
+    
+    large_factors_list = []
+    
+    for number in range(1 , (int((N ** 0.5)) + 1)):
+        
+        if((N % number) == 0):
+            
+            small_factors_list.append(number)
+            
+            if(number != (N // number)):
+                
+                large_factors_list.append((N // number))
+    
+    factors_list = (small_factors_list + large_factors_list[::-1])
+    
+    return factors_list
+
+[print(*get_factors_of_N(factor_value)) for factor_value in get_factors_of_N(int(input().strip()))]
