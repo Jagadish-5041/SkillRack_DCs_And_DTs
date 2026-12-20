@@ -1,0 +1,13 @@
+Problem Statement :-
+
+String - YES Or NO Or EQUAL in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+S = input().strip().lower()
+
+y_s_count = S.count('y')
+
+n_s_count = S.count('n')
+
+print(("YES") if(y_s_count > n_s_count) else (("NO") if(y_s_count < n_s_count) else ("EQUAL")))
