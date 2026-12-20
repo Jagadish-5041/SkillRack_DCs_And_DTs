@@ -1,0 +1,41 @@
+Problem Statement :-
+
+String - Middle Integer(s) in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def is_within_bounds(index , N):
+    
+    return (0 <= index < N)
+
+def is_odd(N):
+    
+    return ((N & 1) == 1)
+
+S = input().strip()
+
+S_N = len(S)
+
+S_i = 0
+
+numbers_list = []
+
+while(is_within_bounds(S_i , S_N)):
+    
+    while((is_within_bounds(S_i , S_N)) and (not S[S_i].isdigit())):
+        
+        S_i = (S_i + 1)
+    
+    number_string = ""
+    
+    while((is_within_bounds(S_i , S_N)) and (S[S_i].isdigit())):
+        
+        number_string = (number_string + S[S_i])
+        
+        S_i = (S_i + 1)
+    
+    (numbers_list.append(number_string)) if(number_string) else ("")
+
+N = len(numbers_list)
+
+(print(numbers_list[(N // 2)])) if(is_odd(N)) else (print(numbers_list[((N // 2) - 1)] , numbers_list[(N // 2)]))
