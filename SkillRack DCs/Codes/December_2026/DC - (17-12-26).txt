@@ -1,0 +1,11 @@
+Problem Statement :-
+
+Character At Position in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def get_X_th_lower_case_alphabet(X):
+    
+    return chr((ord('a') + (X - 1)))
+
+(lambda N : print(*[get_X_th_lower_case_alphabet(X) for X in list(map(int , input().strip().split()))] , sep = "")) (int(input().strip()))
