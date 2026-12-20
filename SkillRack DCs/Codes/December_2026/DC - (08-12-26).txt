@@ -1,0 +1,25 @@
+Problem Statement :-
+
+Product Of Xth Digits - First And Last in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+import math
+
+def get_length_of_N(N):
+    
+    return ((1) if(N == 0) else (int(math.log10(abs(N))) + 1))
+
+def get_powers_of_10(N):
+    
+    return (10 ** N)
+
+def get_X_th_digit(X , N):
+    
+    divisor_1 = get_powers_of_10(X)
+    
+    divisor_2 = (divisor_1 // 10)
+    
+    return ((N % divisor_1) // divisor_2)
+
+(lambda N , X : print((get_X_th_digit((get_length_of_N(N) - X + 1) , N) * get_X_th_digit(X , N)))) (*map(int , input().strip().split()))
