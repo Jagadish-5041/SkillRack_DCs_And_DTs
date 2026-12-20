@@ -1,0 +1,7 @@
+Problem Statement :-
+
+Reverse Last X Integers in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+(lambda N , X : print(*list(map(int , input().strip().split()))[(N - X) : N][::-1])) (*map(int , input().strip().split()))
