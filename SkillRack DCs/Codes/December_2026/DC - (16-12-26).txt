@@ -1,0 +1,7 @@
+Problem Statement :-
+
+Print Formatted Integer in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+(lambda digits_string : print(('(' + digits_string[0 : 3] + ')') , digits_string[3 : 6] , digits_string[6 : ])) (input().strip())
