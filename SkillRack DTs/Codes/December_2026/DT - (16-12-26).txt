@@ -1,0 +1,21 @@
+Problem Statement :-
+
+Compare Words In Two String Values in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+words_list_1 = input().strip().split()
+
+N = len(words_list_1)
+
+words_list_2 = input().strip().split()
+
+M = len(words_list_2)
+
+data_list = [max(word_string_1 , word_string_2 , key = len) for word_string_1 , word_string_2 in zip(words_list_1 , words_list_2)]
+
+remaining_words_list = max(words_list_1 , words_list_2 , key = len)[min(N , M) : ]
+
+answer_list = (data_list + remaining_words_list)
+
+print(*answer_list)
