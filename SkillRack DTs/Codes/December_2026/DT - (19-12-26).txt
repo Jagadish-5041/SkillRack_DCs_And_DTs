@@ -1,0 +1,29 @@
+Problem Statement :-
+
+Remove Consecutively Repeated Words in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def is_within_bounds(index , N):
+    
+    return (0 <= index < N)
+
+words_list = input().strip().split()
+
+words_list_index = 0
+
+words_list_length = len(words_list)
+
+while(is_within_bounds(words_list_index , words_list_length)):
+    
+    current_word_string = words_list[words_list_index]
+    
+    current_word_string_count = 0
+    
+    while((is_within_bounds(words_list_index , words_list_length)) and (words_list[words_list_index] == current_word_string)):
+        
+        current_word_string_count = (current_word_string_count + 1)
+        
+        words_list_index = (words_list_index + 1)
+    
+    (print(current_word_string , end = " ")) if(current_word_string_count == 1) else ("")
