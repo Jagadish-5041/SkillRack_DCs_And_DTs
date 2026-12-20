@@ -1,0 +1,7 @@
+Problem Statement :-
+
+Sort Every Two Integers in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+(lambda N , values_list : [print(min(values_list[index] , values_list[(index + 1)]) , max(values_list[index] , values_list[(index + 1)]) , sep = " " , end = " ") for index in range(0 , (N - 2 + 1) , 2)]) (int(input().strip()) , list(map(int , input().strip().split())))
