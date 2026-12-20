@@ -1,0 +1,7 @@
+Problem Statement :-
+
+Previous K Integers in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+(lambda N , K : print(*[value for value in range((N - K) , (N + 1))])) (*map(int , input().strip().split()))
