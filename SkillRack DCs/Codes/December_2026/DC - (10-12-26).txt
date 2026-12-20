@@ -1,0 +1,17 @@
+Problem Statement :-
+
+Integers Ending With 10 in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def is_N_ends_with_10(N):
+    
+    return ((N % 100) == 10)
+
+N = int(input().strip())
+
+values_list = list(map(int , input().strip().split()))
+
+answer_list = [value for value in values_list if(is_N_ends_with_10(value))]
+
+(print(*answer_list)) if(answer_list) else (print(-1))
