@@ -1,0 +1,25 @@
+Problem Statement :-
+
+Sum And Product Of Half Digits in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def get_sum_or_product(sum_or_product_flag_value , digits_string):
+    
+    answer_value = (1) if(sum_or_product_flag_value == 1) else (0)
+    
+    for digit_string in digits_string:
+        
+        digit = int(digit_string)
+        
+        answer_value = (answer_value * digit) if(sum_or_product_flag_value == 1) else (answer_value + digit)
+    
+    return answer_value
+
+digits_string = input().strip()
+
+N = len(digits_string)
+
+answer_value = (get_sum_or_product(1 , digits_string[0 : (N // 2)]) + get_sum_or_product(2 , digits_string[(N // 2) : N]))
+
+print(answer_value)
