@@ -1,0 +1,11 @@
+Problem Statement :-
+
+Remove Every 2nd Integer in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def is_even(N):
+    
+    return ((N & 1) == 0)
+
+(lambda N , values_list : print(*[value for index , value in enumerate(values_list) if(not is_even((index + 1)))])) (int(input().strip()) , list(map(int , input().strip().split())))
