@@ -1,0 +1,15 @@
+Problem Statement :-
+
+Multiples Of X From 1 To N in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+N , X = map(int , input().strip().split())
+
+multiples_count = (N // X)
+
+answer_list = []
+
+[(answer_list.append((X * multiple_1)) , answer_list.append((X * multiple_2))) for multiple_1 , multiple_2 in zip(range(1 , (((multiples_count // 2) + (multiples_count % 2)) + 1)) , range(multiples_count , 0 , -1))]
+
+print(*answer_list[0 : multiples_count])
