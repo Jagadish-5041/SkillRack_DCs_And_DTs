@@ -1,0 +1,21 @@
+Problem Statement :-
+
+First Two Larger Columns in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+N = int(input().strip())
+
+R = N
+
+C = N
+
+matrix = [list(map(int , input().strip().split())) for i in range(0 , R)]
+
+maximum_values_data_map = {}
+
+[maximum_values_data_map.setdefault(max(matrix[i][j] for i in range(0 , R)) , []).append(j) for j in range(0 , C)]
+
+columns_data_list = [maximum_values_data_map[maximum_value][0] for maximum_value in sorted(maximum_values_data_map.keys() , reverse = True)][0 : 2]
+
+[print(*[matrix[i][j] for j in columns_data_list]) for i in range(0 , R)]
