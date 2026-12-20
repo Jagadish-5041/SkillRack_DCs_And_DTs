@@ -1,0 +1,29 @@
+Problem Statement :-
+
+Print The Next Occurring Consonant in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def get_offset_value(alphabet):
+    
+    return ((ord('a')) if(alphabet.islower()) else (ord('A')))
+
+def get_next_alphabet(current_alphabet , offset_value):
+    
+    return chr((((ord(current_alphabet) - offset_value + 1) % 26) + offset_value))
+
+def is_consonant(character):
+    
+    return ((character.isalpha()) and (character not in "aeiouAEIOU"))
+
+input_alphabet = input().strip()
+
+offset_value = get_offset_value(input_alphabet)
+
+current_alphabet = get_next_alphabet(input_alphabet , offset_value)
+
+while(not is_consonant(current_alphabet)):
+    
+    current_alphabet = get_next_alphabet(current_alphabet , offset_value)
+
+print(current_alphabet)
