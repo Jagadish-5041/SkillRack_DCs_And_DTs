@@ -1,0 +1,13 @@
+Problem Statement :-
+
+Matrix - Row And Column Swap in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+R , C = map(int , input().strip().split())
+
+matrix = [list(map(int , input().strip().split())) for i in range(0 , R)]
+
+coordinates_and_values_map = {(0 , 0) : ((R - 1) , (C - 1)) , (0 , (C - 1)) : ((R - 1) , 0) , ((R - 1) , 0) : (0 , (C - 1)) , ((R - 1) , (C - 1)) : (0 , 0)}
+
+[print(*[(matrix[coordinates_and_values_map[(i , j)][0]][coordinates_and_values_map[(i , j)][1]]) if((i , j) in coordinates_and_values_map) else ((matrix[(R - i - 1)][j]) if((i == 0) or (i == (R - 1))) else ((matrix[i][(C - j - 1)]) if((j == 0) or (j == (C - 1))) else (matrix[i][j]))) for j in range(0 , C)]) for i in range(0 , R)]
