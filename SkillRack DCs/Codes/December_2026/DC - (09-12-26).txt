@@ -1,0 +1,19 @@
+Problem Statement :-
+
+Next Integer With Unit Digit in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def get_unit_digit(N):
+    
+    return (N % 10)
+
+def get_next_number_with_unit_digit_X(N , X):
+    
+    very_next_number = (N + 1)
+    
+    difference_offset_value_to_be_added = get_unit_digit((X - get_unit_digit(very_next_number)))
+    
+    return (very_next_number + difference_offset_value_to_be_added)
+
+(lambda N , X : print(get_next_number_with_unit_digit_X(N , X))) (int(input().strip()) , 2)
