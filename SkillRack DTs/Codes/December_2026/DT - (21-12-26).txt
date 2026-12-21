@@ -1,0 +1,19 @@
+Problem Statement :-
+
+Inplace Sort Odd Digits in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def is_odd(N):
+    
+    return ((N & 1) == 1)
+
+digits_list = list(map(int , input().strip()))
+
+odd_digits_data_list = [(digit , index) for index , digit in enumerate(digits_list) if(is_odd(digit))]
+
+sorted_odd_digits_list = sorted([digit for digit in digits_list if(is_odd(digit))])
+
+[digits_list.__setitem__(data_list[1] , odd_digit) for data_list , odd_digit in zip(odd_digits_data_list , sorted_odd_digits_list)]
+
+print(*digits_list , sep = "")
