@@ -1,0 +1,37 @@
+Problem Statement :-
+
+Remove Repeated K Character in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def is_within_bounds(index , N):
+    
+    return (0 <= index < N)
+
+data_list = input().strip().split()
+
+S = data_list[0]
+
+S_i = 0
+
+S_N = len(S)
+
+K = int(data_list[1])
+
+while(is_within_bounds(S_i , S_N)):
+    
+    current_window_string = ""
+    
+    current_character = S[S_i]
+    
+    current_character_count = 0
+    
+    while((is_within_bounds(S_i , S_N)) and (S[S_i] == current_character) and (current_character_count != K)):
+        
+        current_window_string = (current_window_string + S[S_i])
+        
+        current_character_count = (current_character_count + 1)
+        
+        S_i = (S_i + 1)
+    
+    (print(current_window_string , end = "")) if(current_character_count != K) else ("")
