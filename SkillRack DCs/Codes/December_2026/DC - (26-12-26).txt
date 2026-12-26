@@ -1,0 +1,17 @@
+Problem Statement :-
+
+Reverse Before Last Vowel in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def is_vowel(character):
+    
+    return ((character.isalpha()) and (character in "aeiouAEIOU"))
+
+S = input().strip()
+
+last_vowel_index = [index for index in range(0 , len(S)) if(is_vowel(S[index]))][-1]
+
+new_S = (S[ : last_vowel_index][::-1] + S[last_vowel_index : ])
+
+print(new_S)
