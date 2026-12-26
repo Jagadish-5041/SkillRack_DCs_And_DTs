@@ -1,0 +1,43 @@
+Problem Statement :-
+
+Sum Between 5 And 10 in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def is_within_bounds(index , N):
+    
+    return (0 <= index < N)
+
+N = int(input().strip())
+
+values_list = list(map(int , input().strip().split()))
+
+index = 0
+
+is_5_found_flag = False
+
+sum_value = 0
+
+while(is_within_bounds(index , N)):
+    
+    if((not is_5_found_flag) and (values_list[index] == 5)):
+        
+        is_5_found_flag = True
+        
+        index = (index + 1)
+    
+    elif(is_5_found_flag):
+        
+        while((is_within_bounds(index , N)) and (values_list[index] != 10)):
+            
+            sum_value = (sum_value + values_list[index])
+            
+            index = (index + 1)
+        
+        is_5_found_flag = False
+    
+    else:
+        
+        index = (index + 1)
+
+print(sum_value)
