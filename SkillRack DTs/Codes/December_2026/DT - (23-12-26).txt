@@ -1,0 +1,15 @@
+Problem Statement :-
+
+Bring 0's To Left Or Right in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def is_odd(N):
+    
+    return ((N & 1) == 1)
+
+R , C = map(int , input().strip().split())
+
+binary_matrix = [list(map(int , input().strip().split())) for i in range(0 , R)]
+
+[print(*((sorted(binary_matrix[i])) if(is_odd((i + 1))) else (sorted(binary_matrix[i] , reverse = True)))) for i in range(0 , R)]
