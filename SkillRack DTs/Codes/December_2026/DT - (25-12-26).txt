@@ -1,0 +1,15 @@
+Problem Statement :-
+
+Remove Alphabets At Consonants Position in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def is_consonant(character):
+    
+    return ((character.isalpha()) and (character not in "aeiouAEIOU"))
+
+S = input().strip()
+
+reversed_S = S[::-1]
+
+print(*[reversed_S[index] for index in range(0 , len(S)) if(not is_consonant(S[index]))] , sep = "")
