@@ -1,0 +1,7 @@
+Problem Statement :-
+
+Xth Character - First And Last in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+(lambda S , X : print(S[(X - 1)] , S[(len(S) - X)] , sep = "")) (input().strip() , int(input().strip()))
