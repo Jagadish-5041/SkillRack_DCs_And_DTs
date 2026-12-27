@@ -1,0 +1,23 @@
+Problem Statement :-
+
+Maximum Sum - Two Digit Integers in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+def is_odd(N):
+    
+    return ((N & 1) == 1)
+
+sorted_digits_reversed_list = sorted([int(digit) for digit in input().strip()] , reverse = True)
+
+(sorted_digits_reversed_list.pop()) if(is_odd(len(sorted_digits_reversed_list))) else ("")
+
+N = len(sorted_digits_reversed_list)
+
+tens_position_digits_list = sorted_digits_reversed_list[ : (N // 2)]
+
+ones_position_digits_list = sorted_digits_reversed_list[(N // 2) : ]
+
+sum_value = sum(((digit_1 * 10) + digit_2) for digit_1 , digit_2 in zip(tens_position_digits_list , ones_position_digits_list))
+
+print(sum_value)
