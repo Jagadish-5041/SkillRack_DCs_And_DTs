@@ -1,0 +1,11 @@
+Problem Statement :-
+
+Fan Pattern in DT (Daily Test) in SkillRack in Python - Programming
+
+Code :-
+
+N = int(input().strip())
+
+[print(*([(i - j + 1) if(j <= i) else ('*') for j in range(0 , N)] + [(N - j - i) if(j <= (N - i - 1)) else ('*') for j in range(0 , N)])) for i in range(0 , N)]
+
+[print(*([(N - j) if(j >= (N - i - 1)) else ('*') for j in range(0 , N)] + [(N - j) if(j >= i) else ('*') for j in range(0 , N)])) for i in range(0 , N)]
