@@ -1,0 +1,15 @@
+Problem Statement :-
+
+Odd Or Even - 1 Or 2 in DC (Daily Challenge) in SkillRack in Python - Programming
+
+Code :-
+
+def get_parity_bit(N):
+    
+    return (N & 1)
+
+def get_replaced_digit(digit):
+    
+    return (get_parity_bit(digit) + 1)
+
+print(*[get_replaced_digit(int(digit_string)) for digit_string in input().strip()] , sep = "")
